@@ -1,0 +1,122 @@
+/* --- RESET & BODY --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0fdfa; /* Warna latar biru sangat muda (azure) */
+    color: #333;
+    text-align: center; /* Membuat semua teks berada di tengah */
+}
+
+/* --- NAVIGATION BAR --- */
+.navbar {
+    background-color: #d1fae5; /* Warna latar hijau muda seperti di gambarmu */
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sedikit bayangan agar elegan */
+}
+
+
+.ul-navbar {
+    list-style-type: none;
+    display: flex;
+    justify-content: center; /* Membawa menu ke tengah */
+    gap: 15px; /* Jarak antar tombol menu */
+}
+
+.li-navbar {
+    border: 1px solid #10b981;
+    padding: 10px 20px;
+    background-color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.a-navbar {
+    color:rgb(11, 93, 33);
+    text-decoration: none;
+}
+
+.li-navbar:hover {
+    background-color: #10b981; /* Berubah warna saat disentuh mouse */
+    color: white;
+    transition: .5s ease-in-out;
+    transition-delay: .3s;
+    border-radius: 15px;
+}
+
+/* --- HEADER (JUDUL) --- */
+.judul {
+    margin-top: 15px;
+    color: #111;
+}
+
+h2.judul {
+    margin-bottom: 30px; /* Jarak antara judul dan gambar */
+}
+
+/* --- CONTENT 1 (GAMBAR HATI) --- */
+.content1 {
+    margin: 20px auto;
+}
+
+.content1 img {
+    border-radius: 10px; /* Membuat ujung gambar sedikit membulat */
+    background-color: white; /* Memberi background putih pada gambar */
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* --- CONTENT 2, 3, & 4 (FORM & PERTANYAAN) --- */
+.content2, .content3, .content4 {
+    display: flex;
+    justify-content: center; /* Membuat teks dan kotak input ada di tengah */
+    align-items: center; /* Sejajar lurus secara vertikal */
+    gap: 10px; /* Jarak antara teks pertanyaan dan kotak input */
+    margin: 15px auto;
+}
+
+.content2 p, .content3 p, .content4 p {
+    font-weight: 500;
+}
+
+/* --- FOOTER --- */
+.footer {
+    margin-top: 50px;
+    padding: 30px 0;
+}
+
+.footer h1 {
+    font-size: 24px;
+    letter-spacing: 2px; /* Memberi jarak antar huruf */
+}
+
+/* --- TOMBOL SUBMIT --- */
+.content-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.btn-submit {
+    background-color: #10b981; /* Warna hijau senada dengan menu hover */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px; /* Membuat sudut tombol membulat (pill style) */
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+/* Efek saat tombol disentuh mouse */
+.btn-submit:hover {
+    background-color: #059669; /* Hijau lebih gelap */
+    transform: scale(1.05); /* Tombol sedikit membesar */
+}
